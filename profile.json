@@ -1,5 +1,6 @@
 {
   "username": "jrachit250-blip",
+  "accounts": ["jrachit250-blip", "Aagam124"],
   "name": "Aagam Jain",
   "headline": ["I think", "in layers."],
   "focus": "AI · Networking · Scalable systems",
@@ -10,12 +11,27 @@
   "education": { "degree": "B.Tech Computer Science", "school": "MediCaps University" },
 
   "projects": [
-    { "repo": "Ml-ready-", "title": "ML-Ready", "stack": "Python · Machine learning",
-      "tagline": "Finds data-quality risks and recommends cleaning actions." },
-    { "repo": "IMovies-Movie-Ticket-Booking", "title": "IMovies", "stack": "MERN stack",
-      "tagline": "Discover movies, pick seats, book tickets. Admin included." },
-    { "repo": "Oncampus", "title": "OnCampus", "stack": "JavaScript · Freelancing",
-      "tagline": "Where students showcase skills, find projects, build portfolios." }
+    {
+      "owner": "Aagam124",
+      "repo": "Ml-ready-",
+      "title": "ML-Ready",
+      "stack": "Python · Machine learning",
+      "tagline": "Finds data-quality risks and recommends cleaning actions."
+    },
+    {
+      "owner": "Aagam124",
+      "repo": "IMovies-Movie-Ticket-Booking",
+      "title": "IMovies",
+      "stack": "MERN stack",
+      "tagline": "Discover movies, pick seats, book tickets. Admin included."
+    },
+    {
+      "owner": "Aagam124",
+      "repo": "Oncampus",
+      "title": "OnCampus",
+      "stack": "JavaScript · Freelancing",
+      "tagline": "Where students showcase skills, find projects, build portfolios."
+    }
   ],
 
   "roadmap": [
