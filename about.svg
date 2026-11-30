@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" width="100%">
+<defs><clipPath id="cp"><rect width="800" height="490" rx="20"/></clipPath>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#15130F" opacity=".18"/></pattern>
+<style>
+.serif{font-family:Georgia,'Times New Roman',serif} .sans{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.lbl{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:13px;letter-spacing:2px;font-weight:700;fill:#15130F}
+@keyframes fl{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-8px)}}
+@keyframes fl2{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(6px,-5px) rotate(2deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes mq{to{transform:translateX(-560px)}}
+.a1{animation:fl 6s ease-in-out infinite} .a2{animation:fl2 8s ease-in-out infinite}
+</style></defs>
+<rect width="800" height="490" rx="20" fill="#F2EBDC"/><rect width="800" height="490" rx="20" fill="url(#dots)"/>
+<g clip-path="url(#cp)">
+<text x="50" y="68" class="lbl">01 — ABOUT</text><rect x="50" y="80" width="60" height="5" fill="#FF4B2B"/>
+<text x="50" y="165" class="serif" font-size="60" font-weight="700" fill="#15130F" letter-spacing="-2">AI meets</text>
+<text x="50" y="235" class="serif" font-size="60" font-style="italic" font-weight="700" fill="#2A3BFF" letter-spacing="-2">networking.</text>
+<text x="50" y="285" class="sans" font-size="19" fill="#15130F">Building real-world tech where</text>
+<text x="50" y="312" class="sans" font-size="19" fill="#15130F">AI, networking and scalable</text>
+<text x="50" y="339" class="sans" font-size="19" fill="#15130F">systems meet.</text>
+<g class="a1"><g transform="rotate(-3 615.0 107.5)" class=""><rect x="488" y="53" width="270" height="125" rx="12" fill="#15130F"/><rect x="480" y="45" width="270" height="125" rx="12" fill="#FFC933" stroke="#15130F" stroke-width="3"/></g>
+<text x="500" y="82" class="lbl" transform="rotate(-3 615 107)">STUDYING</text>
+<text x="500" y="135" class="serif" font-size="54" font-weight="700" fill="#15130F" transform="rotate(-3 615 107)">CCNA</text>
+<text x="500" y="158" class="mono" font-size="12" fill="#15130F" transform="rotate(-3 615 107)">In progress · Apr 2027</text></g>
+<g class="a2"><g transform="rotate(4 542.5 270.0)" class=""><rect x="488" y="213" width="125" height="130" rx="12" fill="#15130F"/><rect x="480" y="205" width="125" height="130" rx="12" fill="#FF4B2B" stroke="#15130F" stroke-width="3"/></g>
+<text x="498" y="238" class="lbl" style="fill:#F2EBDC">SHIPPED</text>
+<text x="498" y="296" class="serif" font-size="62" font-weight="700" fill="#F2EBDC">3</text>
+<text x="498" y="320" class="mono" font-size="12" fill="#F2EBDC">projects built</text></g>
+<g class="a1"><g transform="rotate(-4 690.0 270.0)" class=""><rect x="638" y="213" width="120" height="130" rx="12" fill="#15130F"/><rect x="630" y="205" width="120" height="130" rx="12" fill="#79DDB0" stroke="#15130F" stroke-width="3"/></g>
+<text x="646" y="238" class="lbl">BASED IN</text>
+<text x="644" y="285" class="serif" font-size="25" font-weight="700" fill="#15130F">Indore</text>
+<text x="646" y="310" class="mono" font-size="12" fill="#15130F">India</text></g>
+<rect x="50" y="385" width="700" height="3" fill="#15130F"/>
+<text x="50" y="425" class="lbl">EDUCATION</text>
+<text x="190" y="425" class="sans" font-size="19" font-weight="800" fill="#15130F">B.Tech Computer Science</text>
+<text x="190" y="452" class="mono" font-size="14" fill="#15130F" opacity=".75">MediCaps University</text>
+</g>
+<rect x="2" y="2" width="796" height="486" rx="19" fill="none" stroke="#15130F" stroke-width="4"/>
+</svg>
