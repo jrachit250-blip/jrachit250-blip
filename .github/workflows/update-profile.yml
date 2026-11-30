@@ -1,7 +1,7 @@
 name: Update profile
 on:
-  schedule: [{ cron: "0 */6 * * *" }]
-  workflow_dispatch:
+  schedule: [{ cron: "0 */6 * * *" }]   # every 6 hours
+  workflow_dispatch:                    # "Run workflow" button
   push:
     paths: ["profile.json", "scripts/build.py"]
 permissions:
