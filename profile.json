@@ -1,0 +1,29 @@
+{
+  "username": "jrachit250-blip",
+  "name": "Aagam Jain",
+  "headline": ["I think", "in layers."],
+  "focus": "AI · Networking · Scalable systems",
+  "bio": "Building real-world tech where AI, networking and scalable systems meet.",
+  "website": "https://aagam.dev",
+  "location": "Indore, India",
+  "studying": { "name": "CCNA", "note": "In progress · Apr 2027" },
+  "education": { "degree": "B.Tech Computer Science", "school": "MediCaps University" },
+
+  "projects": [
+    { "repo": "Ml-ready-", "title": "ML-Ready", "stack": "Python · Machine learning",
+      "tagline": "Finds data-quality risks and recommends cleaning actions." },
+    { "repo": "IMovies-Movie-Ticket-Booking", "title": "IMovies", "stack": "MERN stack",
+      "tagline": "Discover movies, pick seats, book tickets. Admin included." },
+    { "repo": "Oncampus", "title": "OnCampus", "stack": "JavaScript · Freelancing",
+      "tagline": "Where students showcase skills, find projects, build portfolios." }
+  ],
+
+  "roadmap": [
+    { "name": "DSA", "note": "Core + practice", "status": "active" },
+    { "name": "CCNA", "note": "Apr 2027", "status": "active" },
+    { "name": "System Design", "note": "Scale it", "status": "next" },
+    { "name": "Big project", "note": "High impact", "status": "next" }
+  ],
+
+  "fallback_languages": { "Python": 40, "JavaScript": 30, "TypeScript": 14, "SQL": 6, "HTML": 6, "CSS": 4 }
+}
