@@ -640,7 +640,7 @@ def build_theme(theme_name, T):
     # 4. MISSION-CONTROL SONAR CODING RADAR (396x380)
     hours = D.get("hours") or [0] * 24
     max_h = max(hours) or 1
-    cx, cy, R = 198, 168, 82
+    cx, cy, R = 198, 156, 76
     best_s, best_sum = 0, -1
     for h0 in range(24):
         s4 = sum(hours[(h0 + k) % 24] for k in range(4))
@@ -661,7 +661,7 @@ def build_theme(theme_name, T):
         a = math.radians(deg - 90)
         r1 = R + (4 if deg % 90 == 0 else 2)
         rb += f'<line x1="{cx + R * math.cos(a):.1f}" y1="{cy + R * math.sin(a):.1f}" x2="{cx + r1 * math.cos(a):.1f}" y2="{cy + r1 * math.sin(a):.1f}" stroke="{T["dim"]}" stroke-width="1" opacity=".6"/>'
-    for rad in (27, 54, R):
+    for rad in (25, 50, R):
         rb += f'<circle cx="{cx}" cy="{cy}" r="{rad}" fill="none" stroke="{T["line"]}" stroke-width="1" stroke-dasharray="3 4"/>'
     for h_idx in range(24):
         ang = math.radians(h_idx * 15 - 90)
@@ -689,38 +689,43 @@ def build_theme(theme_name, T):
         f'<circle cx="{cx}" cy="{cy}" r="3.5" fill="{T["grn"]}"/>'
     )
     rb += (
-        f'<text x="{cx}" y="{cy - R - 11}" text-anchor="middle" font-size="9.5" font-weight="700" fill="{T["dim"]}">00h</text>'
-        f'<text x="{cx + R + 12}" y="{cy + 3.5}" text-anchor="start" font-size="9.5" font-weight="700" fill="{T["dim"]}">06h</text>'
-        f'<text x="{cx}" y="{cy + R + 18}" text-anchor="middle" font-size="9.5" font-weight="700" fill="{T["dim"]}">12h</text>'
-        f'<text x="{cx - R - 12}" y="{cy + 3.5}" text-anchor="end" font-size="9.5" font-weight="700" fill="{T["dim"]}">18h</text>'
+        f'<text x="{cx}" y="{cy - R - 10}" text-anchor="middle" font-size="9.5" font-weight="700" fill="{T["dim"]}">00h</text>'
+        f'<text x="{cx + R + 11}" y="{cy + 3.5}" text-anchor="start" font-size="9.5" font-weight="700" fill="{T["dim"]}">06h</text>'
+        f'<text x="{cx}" y="{cy + R + 17}" text-anchor="middle" font-size="9.5" font-weight="700" fill="{T["dim"]}">12h</text>'
+        f'<text x="{cx - R - 11}" y="{cy + 3.5}" text-anchor="end" font-size="9.5" font-weight="700" fill="{T["dim"]}">18h</text>'
     )
     dna = D.get("dna") or {"feat": 1}
     dna_tot = sum(dna.values()) or 1
     dna_cols = [("feat", T["grn"]), ("fix", T["mag"]), ("perf", T["cya"]), ("style", T["vio"]), ("docs", T["amb"]), ("other", T["dim"])]
-    rb += f'<text x="22" y="298" font-size="9.2" letter-spacing="1.4" fill="{T["dim"]}">COMMIT DNA (CONVENTIONAL DISTRIBUTION)</text>'
+    rb += f'<text x="22" y="282" font-size="9.2" letter-spacing="1.4" fill="{T["dim"]}">COMMIT DNA (CONVENTIONAL DISTRIBUTION)</text>'
     dx, dw = 22, 352
     for key, col in dna_cols:
         cnt = dna.get(key, 0)
         if cnt <= 0:
             continue
         w = max(4, dw * cnt / dna_tot)
-        rb += f'<rect x="{dx:.1f}" y="308" width="{max(2, w - 2):.1f}" height="11" rx="3" fill="{col}"/>'
+        rb += f'<rect x="{dx:.1f}" y="292" width="{max(2, w - 2):.1f}" height="11" rx="3" fill="{col}"/>'
         dx += w
-    lx, ly = 22, 341
+    lx, ly = 22, 326
     for key, col in dna_cols:
         cnt = dna.get(key, 0)
         if cnt <= 0:
             continue
         tag = f"{key} {round(100 * cnt / dna_tot)}%"
-        if lx + len(tag) * 6.5 + 16 > 380:
-            lx, ly = 22, ly + 16
+        if lx + len(tag) * 6.5 + 16 > 378:
+            lx, ly = 22, ly + 18
         rb += f'<circle cx="{lx + 4}" cy="{ly - 3.5}" r="3.4" fill="{col}"/><text x="{lx + 12}" y="{ly}" font-size="10" fill="{T["txt"]}">{tag}</text>'
         lx += len(tag) * 6.5 + 18
     out["radar"] = shell(396, 380, rb, T, minimal_hdr=("CODING SONAR // IST", peak_lbl, T["amb"]), glow_x="50%", glow_y="45%", glow_c=T["cya"], defs=radar_defs, crosshairs=True)
 
-    # 5. SHOWSTOPPER: 3D ISOMETRIC CONTRIBUTION SKYLINE (800x344)
+    # 5. PRECISION CONTRIBUTION PULSE + VELOCITY SPARKLINE (800x316)
     pb = ""
-    WEEKS = 22
+    WEEKS = 30
+    pulse_defs = (
+        f'<linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">'
+        f'<stop offset="0%" stop-color="{T["cya"]}" stop-opacity=".32"/>'
+        f'<stop offset="100%" stop-color="{T["cya"]}" stop-opacity="0"/></linearGradient>'
+    )
     if contrib_map:
         dates = sorted(contrib_map.keys())
         last_dt = datetime.strptime(dates[-1], "%Y-%m-%d").date()
@@ -744,8 +749,8 @@ def build_theme(theme_name, T):
             else:
                 run = 0
 
-        pb += f'<text x="36" y="68" font-size="11" letter-spacing="1.6" font-weight="700" fill="{T["grn"]}">$ git skyline --isometric --weeks {WEEKS}</text>'
-        pb += f'<text class="sans" x="36" y="108" font-size="34" font-weight="800" fill="{T["txt"]}" letter-spacing="-1">Commit <tspan fill="url(#hg)">skyline.</tspan></text>'
+        pb += f'<text x="36" y="64" font-size="11" letter-spacing="1.6" font-weight="700" fill="{T["grn"]}">$ git pulse --weeks {WEEKS}</text>'
+        pb += f'<text class="sans" x="36" y="102" font-size="32" font-weight="800" fill="{T["txt"]}" letter-spacing="-1">Shipping <tspan fill="url(#hg)">cadence.</tspan></text>'
 
         pills = [(f"ACTIVE {active_days}D", T["grn"]), (f"STREAK {cur_streak}D", T["amb"]), (f"BEST {best_streak}D", T["cya"])]
         px = 764
@@ -753,38 +758,61 @@ def build_theme(theme_name, T):
             pw = len(txt) * 7.1 + 20
             px -= pw
             pb += (
-                f'<rect x="{px:.0f}" y="76" width="{pw:.0f}" height="24" rx="12" fill="{T["panel"]}" stroke="{col}" stroke-width="1.2"/>'
-                f'<text x="{px + pw / 2:.0f}" y="92" text-anchor="middle" font-size="10" font-weight="700" fill="{col}">{txt}</text>'
+                f'<rect x="{px:.0f}" y="72" width="{pw:.0f}" height="24" rx="12" fill="{T["panel"]}" stroke="{col}" stroke-width="1.2"/>'
+                f'<text x="{px + pw / 2:.0f}" y="88" text-anchor="middle" font-size="10" font-weight="700" fill="{col}">{txt}</text>'
             )
             px -= 8
 
-        OX, OY = 278, 126
-        DX, DY = 16, 8
-        RX, RY = 11.5, 5.8
-        HEIGHTS = [3, 12, 22, 34, 48]
-        cells = []
+        # Clean 30-week heatmap grid on the left (x=54..558, y=134..250) + Weekly Velocity Sparkline panel on the right (x=578..764)
+        CELL, GAP = 13, 3.8
+        STEP = CELL + GAP
+        GX, GY = 54, 142
+        MONTHS = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+        last_m = None
+        weekly = [0] * WEEKS
         for idx in range(total_cells):
             cur_d = start_dt + timedelta(days=idx)
             ci, ri = idx // 7, idx % 7
+            cx_c, cy_c = GX + ci * STEP, GY + ri * STEP
+            if ri == 0 and cur_d.month != last_m and ci < WEEKS - 1:
+                last_m = cur_d.month
+                pb += f'<text x="{cx_c:.1f}" y="{GY - 9}" font-size="9.5" fill="{T["dim"]}">{MONTHS[cur_d.month]}</text>'
             lvl = min(4, max(0, contrib_map.get(cur_d.isoformat(), 0)))
-            cells.append((ci + ri, ci, ri, lvl))
-        cells.sort()
-        for _, ci, ri, lvl in cells:
-            sx = OX + (ci - ri) * DX
-            sy = OY + (ci + ri) * DY
-            th = HEIGHTS[lvl]
-            stroke = T["line"] if lvl == 0 else T["iso_top"][lvl]
-            pb += iso_slab(sx, sy - th, RX, RY, th, T["iso_top"][lvl], T["iso_left"][lvl], T["iso_right"][lvl], stroke, opacity=".95")
+            weekly[min(WEEKS - 1, ci)] += lvl
+            fill = T["iso_top"][lvl]
+            stroke = T["line"] if lvl == 0 else fill
+            anim = ""
             if lvl >= 3:
-                pb += f'<circle cx="{sx}" cy="{sy - th}" r="2.2" fill="#FFFFFF" opacity=".8" class="pulse"/>'
+                anim = f'<animate attributeName="opacity" values=".68;1;.68" dur="{2.1 + (idx % 4) * 0.35:.2f}s" repeatCount="indefinite"/>'
+            pb += f'<rect x="{cx_c:.1f}" y="{cy_c:.1f}" width="{CELL}" height="{CELL}" rx="3.2" fill="{fill}" stroke="{stroke}" stroke-width=".7">{anim}</rect>'
 
-        pb += f'<text x="36" y="324" font-size="10" fill="{T["dim"]}">3D isometric extrusion of real daily commit density ({len(ACCOUNTS)} accounts)</text>'
+        for r_lbl, r_idx in (("M", 1), ("W", 3), ("F", 5)):
+            pb += f'<text x="36" y="{GY + r_idx * STEP + 10:.1f}" font-size="9.5" fill="{T["dim"]}">{r_lbl}</text>'
+
+        # Right mini telemetry card: Weekly Velocity Sparkline
+        VX, VY, VW, VH = 582, 128, 184, 130
+        pb += f'<rect x="{VX}" y="{VY}" width="{VW}" height="{VH}" rx="10" fill="{T["panel2"]}" stroke="{T["line"]}"/>'
+        pb += f'<text x="{VX + 14}" y="{VY + 20}" font-size="9" letter-spacing="1.2" fill="{T["dim"]}">WEEKLY VELOCITY</text>'
+        pb += f'<text x="{VX + 14}" y="{VY + 36}" font-size="11" font-weight="700" fill="{T["cya"]}">{sum(weekly[-4:])} pts / 4w</text>'
+        w_max = max(weekly) or 1
+        pts_sp = []
+        for i, wv in enumerate(weekly):
+            sx = VX + 14 + i * ((VW - 28) / max(1, WEEKS - 1))
+            sy = VY + VH - 18 - 54 * (wv / w_max)
+            pts_sp.append((sx, sy))
+        poly_line = " ".join(f"{sx:.1f},{sy:.1f}" for sx, sy in pts_sp)
+        area_line = f"{pts_sp[0][0]:.1f},{VY + VH - 18} " + poly_line + f" {pts_sp[-1][0]:.1f},{VY + VH - 18}"
+        pb += f'<polygon points="{area_line}" fill="url(#sparkFill)"/>'
+        pb += f'<polyline points="{poly_line}" fill="none" stroke="{T["cya"]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+        pb += f'<circle cx="{pts_sp[-1][0]:.1f}" cy="{pts_sp[-1][1]:.1f}" r="3.5" fill="{T["grn"]}" class="pulse"/>'
+
+        pb += f'<text x="36" y="294" font-size="10" fill="{T["dim"]}">combined daily activity across {" + ".join(ACCOUNTS)}</text>'
         lx = 626
-        pb += f'<text x="{lx - 6}" y="324" text-anchor="end" font-size="10" fill="{T["dim"]}">Less</text>'
+        pb += f'<text x="{lx - 6}" y="294" text-anchor="end" font-size="10" fill="{T["dim"]}">Less</text>'
         for k, lc in enumerate(T["iso_top"]):
-            pb += f'<rect x="{lx + k * 16}" y="314" width="11" height="11" rx="2.5" fill="{lc}" stroke="{T["line"] if k == 0 else lc}" stroke-width=".6"/>'
-        pb += f'<text x="{lx + 5 * 16 + 4}" y="324" font-size="10" fill="{T["dim"]}">More</text>'
-    out["pulse"] = shell(800, 344, pb, T, minimal_hdr=("TELEMETRY // 3D SKYLINE", f"{WEEKS} WEEKS LIVE", T["grn"]), glow_x="52%", glow_y="62%", glow_c=T["grn"], crosshairs=True)
+            pb += f'<rect x="{lx + k * 16}" y="284" width="11" height="11" rx="2.5" fill="{lc}" stroke="{T["line"] if k == 0 else lc}" stroke-width=".6"/>'
+        pb += f'<text x="{lx + 5 * 16 + 4}" y="294" font-size="10" fill="{T["dim"]}">More</text>'
+    out["pulse"] = shell(800, 316, pb, T, minimal_hdr=("TELEMETRY // ACTIVITY PULSE", f"{WEEKS} WEEKS LIVE", T["grn"]), glow_x="22%", glow_y="70%", glow_c=T["grn"], defs=pulse_defs, crosshairs=True)
 
     # 6. LANGUAGES WIDE SPECTRUM BAR (800x208)
     L = D["langs"] or CFG["fallback_languages"]
@@ -898,8 +926,7 @@ def build_theme(theme_name, T):
                 xc += w + 6
             if nodes:
                 b += render_pipeline(nodes, 19, 298, 82, 10, T, font_sz=8.6)
-            short_repo = p["repo"] if len(p["repo"]) <= 22 else p["repo"][:21].rstrip("-_") + "…"
-            out["project-2"] = shell(396, 344, b, T, minimal_hdr=(f"02 // {short_repo}", "OPEN →", T["grn"]), glow_x="50%", glow_y="55%", glow_c=T["amb"])
+            out["project-2"] = shell(396, 344, b, T, minimal_hdr=(f"02 // {owner}/{p['title']}", "OPEN →", T["grn"]), glow_x="50%", glow_y="55%", glow_c=T["amb"])
             proj_files.append(("project-2", {**p, "owner": owner}))
 
         else:
@@ -940,8 +967,7 @@ def build_theme(theme_name, T):
                 xc += w + 6
             if nodes:
                 b += render_pipeline(nodes, 19, 298, 82, 10, T, font_sz=8.6)
-            short_repo = p["repo"] if len(p["repo"]) <= 22 else p["repo"][:21].rstrip("-_") + "…"
-            out["project-3"] = shell(396, 344, b, T, minimal_hdr=(f"03 // {short_repo}", "OPEN →", T["grn"]), glow_x="50%", glow_y="55%", glow_c=T["vio"])
+            out["project-3"] = shell(396, 344, b, T, minimal_hdr=(f"03 // {owner}/{p['title']}", "OPEN →", T["grn"]), glow_x="50%", glow_y="55%", glow_c=T["vio"])
             proj_files.append(("project-3", {**p, "owner": owner}))
 
     # 8. ACTIVITY DRAWER SVG (800xheight)
