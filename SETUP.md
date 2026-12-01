@@ -1,104 +1,52 @@
-# TRACE — Profile Setup & Customization Guide
+# TRACE GitHub Profile Setup
 
-This repository powers the **TRACE — A Developer in Motion** GitHub profile (`jrachit250-blip`).
-Static editorial sections live in `README.md`, while live GitHub metrics and SVG diagrams are generated into `assets/light/`, `assets/dark/`, and `README.md` marker blocks (`<!-- TRACE_PROJECTS_START -->` and `<!-- TRACE_DYNAMIC_START -->`).
+## 1. Target Repository
 
----
+This project is deployed to:
 
-## 1. Setup (GitHub Actions)
+`jrachit250-blip/jrachit250-blip` (and is portable to `Aagam124/Aagam124`).
 
-1. Ensure the repository structure contains:
-   - `.github/workflows/update-profile.yml`
-   - `scripts/build.py`
-   - `profile.json`
-   - `README.md`
-   - `assets/light/` and `assets/dark/`
-2. In your GitHub repo: **Settings → Actions → General → Workflow permissions** → select **Read and write permissions** → **Save**.
-3. Open the **Actions** tab → **Update profile** → **Run workflow** to trigger an immediate sync.
-4. From then on, GitHub Actions runs automatically every 6 hours (`0 */6 * * *`) and on any push to `profile.json` or `scripts/build.py`.
+## 2. Install
 
-To run locally:
+1. Clone or initialize your profile repository (`jrachit250-blip/jrachit250-blip` or `Aagam124/Aagam124`).
+2. Push all files from this directory to `main`:
+   ```bash
+   git init -b main
+   git add .
+   git commit -m "feat: initialize TRACE profile"
+   git remote add origin https://github.com/jrachit250-blip/jrachit250-blip.git
+   git push -u origin main
+   ```
 
-```bash
-python scripts/build.py
+## 3. Enable GitHub Actions
+
+1. Open **Settings → Actions → General** on `Aagam124/Aagam124`.
+2. Under **Workflow permissions**, select **Read and write permissions** and click **Save**.
+3. The workflow uses the built-in `GITHUB_TOKEN`; no personal access token or external secrets are required.
+
+## 4. Run Manually & Schedule
+
+- Open **Actions → TRACE Telemetry → Run workflow** to trigger an immediate sync.
+- The workflow also runs automatically every **6 hours** (`17 */6 * * *`) and on pushes to `scripts/config.json` or `scripts/update_telemetry.py`.
+- It only creates a commit (`chore: update GitHub telemetry`) when `README.md`, `assets/`, or `data/` actually changes.
+
+## 5. Protected README Markers
+
+The updater modifies **only** the block between:
+
+```markdown
+<!-- TRACE_DYNAMIC_START -->
+...
+<!-- TRACE_DYNAMIC_END -->
 ```
 
----
+Everything else in `README.md` (`<!-- HERO -->`, `<!-- ENGINEERING TRACE -->`, `<!-- DESTINATIONS -->`, `<!-- CURRENT SIGNAL -->`, `<!-- NEXT HOPS -->`, `<!-- FOOTER -->`) is static and never overwritten.
 
-## 2. Adding or Removing Projects (`DESTINATIONS`)
+## 6. Configuration (`scripts/config.json`)
 
-Edit the `"projects"` array in `profile.json`:
-
-```json
-{
-  "owner": "Aagam124",
-  "repo": "Repo-Name",
-  "title": "PROJECT TITLE",
-  "stack": "Domain · Tech · Stack",
-  "description": "Concise one-line technical description."
-}
-```
-
-- **Add a project:** Append a new object to `"projects"`.
-- **Remove a project:** Delete its object from `"projects"`.
-- Commit and push `profile.json` (or run `python scripts/build.py` locally). `scripts/build.py` automatically updates the `<!-- TRACE_PROJECTS_START --> ... <!-- TRACE_PROJECTS_END -->` block in `README.md` and updates the destination endpoints on `trace.svg` (up to 4 endpoints shown on the diagram).
-
----
-
-## 3. Changing Colors
-
-Edit the `"colors"` object in `profile.json`. Both `"light"` (used on GitHub Light Mode) and `"dark"` (used on GitHub Dark Mode via `<picture>`) are supported:
-
-```json
-"colors": {
-  "light": {
-    "bg": "#FAF9F6",
-    "surface": "#FFFFFF",
-    "ink": "#14171A",
-    "muted": "#5B6570",
-    "border": "#DFE3E8",
-    "accent": "#0D7A5F",
-    "signal": "#D97706",
-    "track": "#EAEEF2"
-  },
-  "dark": {
-    "bg": "#0D1117",
-    "surface": "#131920",
-    "ink": "#E6EDF3",
-    "muted": "#8B949E",
-    "border": "#262E38",
-    "accent": "#2EA07A",
-    "signal": "#E08B3C",
-    "track": "#1C232C"
-  }
-}
-```
-
-- `"accent"`: Primary teal/green route & active node color.
-- `"signal"`: Subtle secondary signal pulse & destination indicator.
-- `"bg"` / `"ink"` / `"muted"` / `"border"`: Canvas, typography, and hairline rule palette.
-
----
-
-## 4. Changing the Trace Nodes (`ENGINEERING TRACE`)
-
-Edit `"trace_nodes"` in `profile.json` (5 nodes):
-
-```json
-{
-  "id": "01",
-  "name": "SYSTEMS",
-  "stack": "Python · C++ · DSA · Linux",
-  "note": "Where everything starts.",
-  "status": "active"
-}
-```
-
-- Keep `"stack"` under ~34 characters and `"note"` concise so typography remains crisp on mobile viewports.
-- Set `"status": "destination"` on the final node (`05`) to apply the subtle target pulse ring.
-
----
-
-## 5. Editing Static Sections
-
-Everything outside `<!-- TRACE_PROJECTS_START --> ... <!-- TRACE_PROJECTS_END -->` and `<!-- TRACE_DYNAMIC_START --> ... <!-- TRACE_DYNAMIC_END -->` in `README.md` (Identity, `CURRENT SIGNAL`, `NEXT HOPS`, and Footer) is never overwritten by `scripts/build.py`—edit those directly in `README.md`.
+- `username`: GitHub account to query (`"Aagam124"`).
+- `excluded_repositories`: Repo names to exclude from counts/languages (defaults to `["Aagam124"]`).
+- `commits_days`: Trailing window for commit counting (`365`).
+- `themes.light` / `themes.dark`: Color palette tokens for `trace*.svg` and `telemetry*.svg`.
+- `trace_nodes`: The 5 Engineering Trace hops shown in `assets/trace.svg` and `assets/trace-dark.svg`.
+- `destinations`: Short destination labels branching out from Node 05 (`IMPACT`).

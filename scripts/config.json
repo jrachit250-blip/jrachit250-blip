@@ -1,0 +1,72 @@
+{
+  "username": "Aagam124",
+  "excluded_repositories": ["Aagam124"],
+  "include_forks": false,
+  "commits_days": 365,
+  "max_language_repositories": 30,
+  "max_commit_repositories": 30,
+  "activity_weeks": 32,
+  "themes": {
+    "light": {
+      "bg": "#FAF9F6",
+      "surface": "#FFFFFF",
+      "ink": "#14171A",
+      "muted": "#5B6570",
+      "border": "#DFE3E8",
+      "accent": "#0D7A5F",
+      "signal": "#D97706"
+    },
+    "dark": {
+      "bg": "#0D1117",
+      "surface": "#131920",
+      "ink": "#E6EDF3",
+      "muted": "#8B949E",
+      "border": "#262E38",
+      "accent": "#2EA07A",
+      "signal": "#E08B3C"
+    }
+  },
+  "trace_nodes": [
+    {
+      "id": "01",
+      "name": "SYSTEMS",
+      "stack": "Python · C++ · DSA · Linux",
+      "note": "Where everything starts.",
+      "status": "active"
+    },
+    {
+      "id": "02",
+      "name": "NETWORKS",
+      "stack": "TCP/IP · Routing · Switching · CCNA",
+      "note": "How everything connects.",
+      "status": "active"
+    },
+    {
+      "id": "03",
+      "name": "APPLICATIONS",
+      "stack": "React · Node.js · APIs · Databases",
+      "note": "Turning ideas into products.",
+      "status": "active"
+    },
+    {
+      "id": "04",
+      "name": "INTELLIGENCE",
+      "stack": "AI · Agents · LLMs · Multimodal",
+      "note": "Making systems smarter.",
+      "status": "active"
+    },
+    {
+      "id": "05",
+      "name": "IMPACT",
+      "stack": "Real-world engineering builds",
+      "note": "Building things that matter.",
+      "status": "destination"
+    }
+  ],
+  "destinations": [
+    "Multi-Modal",
+    "ML-Ready",
+    "IMovies",
+    "OnCampus"
+  ]
+}

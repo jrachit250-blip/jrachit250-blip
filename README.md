@@ -1,106 +1,107 @@
-## Aagam Jain
+<!-- HERO -->
+
+# AAGAM JAIN
 
 ### Follow the signal.
 
-**AI × Networking × Systems**
+`AI × NETWORKING × SYSTEMS × SOFTWARE`
 
-> I build software, explore intelligent systems, and understand how everything connects.
+B.Tech CSE · Medi-Caps University · Indore, India
 
-`B.Tech CSE · Medi-Caps University · Indore, India`
+```text
+●───●────●────●
+    TRACE ACTIVE
+```
 
 ---
 
-## ENGINEERING TRACE
+<!-- ENGINEERING TRACE -->
 
-`TRACE 001`
+## ENGINEERING TRACE
+<sub><code>TRACE 001</code></sub>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/trace.svg?v=1796144138">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/trace.svg?v=1796144138">
-    <img alt="Engineering Trace diagram from Systems through Networks, Applications, Intelligence, to Impact across ML-Ready, IMovies, Multi-Modal Input Layer, and OnCampus." src="./assets/light/trace.svg?v=1796144138" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/trace-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/trace.svg">
+    <img alt="Engineering Trace diagram connecting Systems, Networks, Applications, Intelligence, and Impact." src="./assets/trace.svg" width="100%">
   </picture>
 </p>
 
 ---
 
-# DESTINATIONS
+<!-- DESTINATIONS -->
 
-<sub><code>SELECTED WORK</code></sub>
+## DESTINATIONS
+<sub><code>Selected work.</code></sub>
 
-<!-- TRACE_PROJECTS_START -->
-**`01` &nbsp; [ML-READY](https://github.com/Aagam124/Ml-ready-)**  
-Detects dataset quality risks and recommends targeted cleaning actions before training.  
-<sub><code>AI · Data Quality · Python · updated 10d ago</code></sub>
+**`01` &nbsp; [MULTI-MODAL INPUT LAYER](https://github.com/Aagam124/Multi-Modal-Input-Layer-for-Enterprise-AI-Systems)**  
+Standardizing multimodal input before downstream AI/telco engines.  
+<sub><code>Voice · Vision · Files · Text</code></sub>
 
-**`02` &nbsp; [IMOVIES](https://github.com/Aagam124/IMovies-Movie-Ticket-Booking)**  
-Movie discovery, interactive seat selection, booking flow, and admin management.  
-<sub><code>MERN · Movie Booking · Full Stack · updated 1mo ago</code></sub>
+**`02` &nbsp; [ML-READY](https://github.com/Aagam124/Ml-ready-)** &nbsp;·&nbsp; [Live Demo](https://ml-ready.onrender.com)  
+Enterprise data quality and ML readiness platform detecting target leakage and dataset defects.  
+<sub><code>Python · FastAPI · React · TypeScript · MongoDB</code></sub>
 
-**`03` &nbsp; [MULTI-MODAL INPUT LAYER](https://github.com/jrachit250-blip/Multi--Modal-Input-Layer)**  
-Unified ingestion layer normalizing voice, vision, and document inputs for AI pipelines.  
-<sub><code>AI · Voice · Vision · Files · updated 4mo ago</code></sub>
+**`03` &nbsp; [IMOVIES](https://github.com/Aagam124/IMovies-Movie-Ticket-Booking)**  
+Movie ticket booking platform with movie discovery, seat selection, booking flow, and admin dashboard.  
+<sub><code>React · Node.js · Express · MongoDB</code></sub>
 
 **`04` &nbsp; [ONCAMPUS](https://github.com/Aagam124/Oncampus)**  
-Campus freelancing and portfolio platform connecting student builders with projects.  
-<sub><code>Student Platform · React · Node.js · updated 25d ago</code></sub>
-<!-- TRACE_PROJECTS_END -->
+Student freelancing marketplace, project collaboration hub, and portfolio network.  
+<sub><code>React · Node.js · Express · MongoDB</code></sub>
 
 ---
 
-# LIVE TELEMETRY
+<!-- LIVE TELEMETRY -->
+
+## LIVE TELEMETRY
+<sub><code>AUTO-SYNCED FROM GITHUB</code></sub>
 
 <!-- TRACE_DYNAMIC_START -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/telemetry.svg?v=1796144138">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/telemetry.svg?v=1796144138">
-    <img alt="Live GitHub telemetry: 4 repositories, 57 sampled commits, 19 active days, 4 followers." src="./assets/light/telemetry.svg?v=1796144138" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry.svg">
+    <img alt="Live telemetry: 3 repositories, 3 followers, 0 stars, 0 forks, 57 commits (12m), 21 active days." src="./assets/telemetry.svg" width="100%">
   </picture>
 </p>
 
-<sub><code>LATEST SIGNAL</code> <code>Aagam124/Ml-ready-</code> (10d ago) &nbsp;·&nbsp; <code>LAST SYNC</code> <code>2026-12-01 16:55 UTC</code></sub>
+<sub><code>REPOSITORIES</code> 3 &nbsp;·&nbsp; <code>FOLLOWERS</code> 3 &nbsp;·&nbsp; <code>STARS</code> 0 &nbsp;·&nbsp; <code>FORKS</code> 0 &nbsp;·&nbsp; <code>COMMITS (12M)</code> 57 &nbsp;·&nbsp; <code>ACTIVE DAYS</code> 21</sub>  
+<sub><code>TOP LANGUAGES</code> JavaScript (62.8%), Python (30.4%), TypeScript (4.6%), CSS (1.8%), HTML (0.2%) &nbsp;·&nbsp; <code>LATEST REPO</code> <code>Ml-ready-</code> &nbsp;·&nbsp; <code>LAST SYNC</code> <code>2026-12-01 17:09 UTC</code></sub>
 <!-- TRACE_DYNAMIC_END -->
 
 ---
 
-# CURRENT SIGNAL
+<!-- CURRENT SIGNAL -->
+
+## CURRENT SIGNAL
 
 ```text
-● AI AGENTS
-● COMPUTER NETWORKS
-● DSA
-○ SYSTEM DESIGN
+CURRENT SIGNAL
+│
+├── AI Agents
+├── Computer Networks
+├── DSA
+└── System Design
 ```
 
 ---
 
-# NEXT HOPS
+<!-- NEXT HOPS -->
 
-```text
-CURRENT
+## NEXT HOPS
 
-DSA
-   │
-   ▼
-CCNA
-   │
-   ▼
-SYSTEM DESIGN
-   │
-   ▼
-DISTRIBUTED SYSTEMS
-   │
-   ▼
-BIG BUILD
-```
+`DSA` → `CCNA` → `SYSTEM DESIGN` → `DISTRIBUTED SYSTEMS` → `BIG BUILD`
 
 ---
+
+<!-- FOOTER -->
 
 **TRACE COMPLETE**
 
 Keep building.  
 Keep exploring.  
-Follow the signal.
+**Follow the signal.**
 
 `Aagam Jain · Indore, India`
