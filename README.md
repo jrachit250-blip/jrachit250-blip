@@ -1,14 +1,106 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/hero.svg?v=1796087698"><img alt="Aagam Jain: I think in layers." src="./assets/dark/hero.svg?v=1796087698" width="100%"></picture></p>
-<p align="center"><a href="https://aagam.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/dock-site.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/dock-site.svg?v=1796087698"><img alt="https://aagam.dev" src="./assets/dark/dock-site.svg?v=1796087698" width="24%"></picture></a> <a href="https://github.com/Aagam124"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/dock-main.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/dock-main.svg?v=1796087698"><img alt="Aagam124" src="./assets/dark/dock-main.svg?v=1796087698" width="24%"></picture></a> <a href="https://github.com/jrachit250-blip"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/dock-alt.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/dock-alt.svg?v=1796087698"><img alt="jrachit250-blip" src="./assets/dark/dock-alt.svg?v=1796087698" width="24%"></picture></a> <a href="https://github.com/Aagam124/Ml-ready-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/dock-now.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/dock-now.svg?v=1796087698"><img alt="Latest: Ml-ready-" src="./assets/dark/dock-now.svg?v=1796087698" width="24%"></picture></a></p>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/about.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/about.svg?v=1796087698"><img alt="About" src="./assets/dark/about.svg?v=1796087698" width="49.5%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/radar.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/radar.svg?v=1796087698"><img alt="Coding Sonar" src="./assets/dark/radar.svg?v=1796087698" width="49.5%"></picture></p>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pulse.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/pulse.svg?v=1796087698"><img alt="3D Commit Skyline" src="./assets/dark/pulse.svg?v=1796087698" width="100%"></picture></p>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/languages.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/languages.svg?v=1796087698"><img alt="Daily Drivers" src="./assets/dark/languages.svg?v=1796087698" width="100%"></picture></p>
-<p align="center"><a href="https://github.com/Aagam124/Ml-ready-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-1.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/project-1.svg?v=1796087698"><img alt="ML-Ready" src="./assets/dark/project-1.svg?v=1796087698" width="100%"></picture></a></p>
-<p align="center"><a href="https://github.com/Aagam124/IMovies-Movie-Ticket-Booking"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-2.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/project-2.svg?v=1796087698"><img alt="IMovies" src="./assets/dark/project-2.svg?v=1796087698" width="49.5%"></picture></a> <a href="https://github.com/Aagam124/Oncampus"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-3.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/project-3.svg?v=1796087698"><img alt="OnCampus" src="./assets/dark/project-3.svg?v=1796087698" width="49.5%"></picture></a></p>
-<details>
-<summary><b>▸ Inspect live <code>$ git log --graph --oneline</code> across repositories</b></summary>
+## Aagam Jain
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/activity.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/activity.svg?v=1796087698"><img alt="Recent commits" src="./assets/dark/activity.svg?v=1796087698" width="100%"></picture></p>
-</details>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/roadmap.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/roadmap.svg?v=1796087698"><img alt="Roadmap" src="./assets/dark/roadmap.svg?v=1796087698" width="100%"></picture></p>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/footer.svg?v=1796087698"><source media="(prefers-color-scheme: light)" srcset="./assets/light/footer.svg?v=1796087698"><img alt="Designed in Indore" src="./assets/dark/footer.svg?v=1796087698" width="100%"></picture></p>
+### Follow the signal.
+
+**AI × Networking × Systems**
+
+> I build software, explore intelligent systems, and understand how everything connects.
+
+`B.Tech CSE · Medi-Caps University · Indore, India`
+
+---
+
+## ENGINEERING TRACE
+
+`TRACE 001`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/trace.svg?v=1796144072">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/trace.svg?v=1796144072">
+    <img alt="Engineering Trace diagram from Systems through Networks, Applications, Intelligence, to Impact across ML-Ready, IMovies, Multi-Modal Input Layer, and OnCampus." src="./assets/light/trace.svg?v=1796144072" width="100%">
+  </picture>
+</p>
+
+---
+
+# DESTINATIONS
+
+<sub><code>SELECTED WORK</code></sub>
+
+<!-- TRACE_PROJECTS_START -->
+**`01` &nbsp; [ML-READY](https://github.com/Aagam124/Ml-ready-)**  
+Detects dataset quality risks and recommends targeted cleaning actions before training.  
+<sub><code>AI · Data Quality · Python · updated 10d ago</code></sub>
+
+**`02` &nbsp; [IMOVIES](https://github.com/Aagam124/IMovies-Movie-Ticket-Booking)**  
+Movie discovery, interactive seat selection, booking flow, and admin management.  
+<sub><code>MERN · Movie Booking · Full Stack · updated 1mo ago</code></sub>
+
+**`03` &nbsp; [MULTI-MODAL INPUT LAYER](https://github.com/jrachit250-blip/Multi--Modal-Input-Layer)**  
+Unified ingestion layer normalizing voice, vision, and document inputs for AI pipelines.  
+<sub><code>AI · Voice · Vision · Files · updated 4mo ago</code></sub>
+
+**`04` &nbsp; [ONCAMPUS](https://github.com/Aagam124/Oncampus)**  
+Campus freelancing and portfolio platform connecting student builders with projects.  
+<sub><code>Student Platform · React · Node.js · updated 25d ago</code></sub>
+<!-- TRACE_PROJECTS_END -->
+
+---
+
+# LIVE TELEMETRY
+
+<!-- TRACE_DYNAMIC_START -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/telemetry.svg?v=1796144072">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/telemetry.svg?v=1796144072">
+    <img alt="Live GitHub telemetry: 4 repositories, 57 sampled commits, 18 active days, 4 followers." src="./assets/light/telemetry.svg?v=1796144072" width="100%">
+  </picture>
+</p>
+
+<sub><code>LATEST SIGNAL</code> <code>Aagam124/Ml-ready-</code> (10d ago) &nbsp;·&nbsp; <code>LAST SYNC</code> <code>2026-12-01 16:54 UTC</code></sub>
+<!-- TRACE_DYNAMIC_END -->
+
+---
+
+# CURRENT SIGNAL
+
+```text
+● AI AGENTS
+● COMPUTER NETWORKS
+● DSA
+○ SYSTEM DESIGN
+```
+
+---
+
+# NEXT HOPS
+
+```text
+CURRENT
+
+DSA
+   │
+   ▼
+CCNA
+   │
+   ▼
+SYSTEM DESIGN
+   │
+   ▼
+DISTRIBUTED SYSTEMS
+   │
+   ▼
+BIG BUILD
+```
+
+---
+
+**TRACE COMPLETE**
+
+Keep building.  
+Keep exploring.  
+Follow the signal.
+
+`Aagam Jain · Indore, India`

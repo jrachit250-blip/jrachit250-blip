@@ -2,44 +2,109 @@
   "username": "jrachit250-blip",
   "accounts": ["jrachit250-blip", "Aagam124"],
   "name": "Aagam Jain",
-  "headline": ["I think", "in layers."],
-  "focus": "AI · Networking · Scalable systems",
-  "bio": "Building real-world tech where AI, networking and scalable systems meet.",
-  "website": "https://aagam.dev",
+  "tagline": "Follow the signal.",
+  "domains": "AI × Networking × Systems",
+  "bio": "I build software, explore intelligent systems, and understand how everything connects.",
+  "education": "B.Tech CSE · Medi-Caps University · Indore, India",
   "location": "Indore, India",
-  "studying": { "name": "CCNA", "note": "In progress · Apr 2027" },
-  "education": { "degree": "B.Tech Computer Science", "school": "MediCaps University" },
+
+  "colors": {
+    "light": {
+      "bg": "#FAF9F6",
+      "surface": "#FFFFFF",
+      "ink": "#14171A",
+      "muted": "#5B6570",
+      "border": "#DFE3E8",
+      "accent": "#0D7A5F",
+      "signal": "#D97706",
+      "track": "#EAEEF2"
+    },
+    "dark": {
+      "bg": "#0D1117",
+      "surface": "#131920",
+      "ink": "#E6EDF3",
+      "muted": "#8B949E",
+      "border": "#262E38",
+      "accent": "#2EA07A",
+      "signal": "#E08B3C",
+      "track": "#1C232C"
+    }
+  },
+
+  "trace_nodes": [
+    {
+      "id": "01",
+      "name": "SYSTEMS",
+      "stack": "Python · C++ · DSA · Linux",
+      "note": "Where everything starts.",
+      "status": "active"
+    },
+    {
+      "id": "02",
+      "name": "NETWORKS",
+      "stack": "TCP/IP · Routing · Switching · CCNA",
+      "note": "How everything connects.",
+      "status": "active"
+    },
+    {
+      "id": "03",
+      "name": "APPLICATIONS",
+      "stack": "React · Node.js · APIs · Databases",
+      "note": "Turning ideas into products.",
+      "status": "active"
+    },
+    {
+      "id": "04",
+      "name": "INTELLIGENCE",
+      "stack": "AI · Agents · LLMs · Multimodal",
+      "note": "Making systems smarter.",
+      "status": "active"
+    },
+    {
+      "id": "05",
+      "name": "IMPACT",
+      "stack": "AI · Full-Stack · Production",
+      "note": "Building things that matter.",
+      "status": "destination"
+    }
+  ],
 
   "projects": [
     {
       "owner": "Aagam124",
       "repo": "Ml-ready-",
-      "title": "ML-Ready",
-      "stack": "Python · Machine learning",
-      "tagline": "Finds data-quality risks and recommends cleaning actions."
+      "title": "ML-READY",
+      "stack": "AI · Data Quality · Python",
+      "description": "Detects dataset quality risks and recommends targeted cleaning actions before training."
     },
     {
       "owner": "Aagam124",
       "repo": "IMovies-Movie-Ticket-Booking",
-      "title": "IMovies",
-      "stack": "MERN stack",
-      "tagline": "Discover movies, pick seats, book tickets. Admin included."
+      "title": "IMOVIES",
+      "stack": "MERN · Movie Booking · Full Stack",
+      "description": "Movie discovery, interactive seat selection, booking flow, and admin management."
+    },
+    {
+      "owner": "jrachit250-blip",
+      "repo": "Multi--Modal-Input-Layer",
+      "title": "MULTI-MODAL INPUT LAYER",
+      "stack": "AI · Voice · Vision · Files",
+      "description": "Unified ingestion layer normalizing voice, vision, and document inputs for AI pipelines."
     },
     {
       "owner": "Aagam124",
       "repo": "Oncampus",
-      "title": "OnCampus",
-      "stack": "JavaScript · Freelancing",
-      "tagline": "Where students showcase skills, find projects, build portfolios."
+      "title": "ONCAMPUS",
+      "stack": "Student Platform · React · Node.js",
+      "description": "Campus freelancing and portfolio platform connecting student builders with projects."
     }
   ],
 
-  "roadmap": [
-    { "name": "DSA", "note": "Core + practice", "status": "active" },
-    { "name": "CCNA", "note": "Apr 2027", "status": "active" },
-    { "name": "System Design", "note": "Scale it", "status": "next" },
-    { "name": "Big project", "note": "High impact", "status": "next" }
-  ],
-
-  "fallback_languages": { "Python": 40, "JavaScript": 30, "TypeScript": 14, "SQL": 6, "HTML": 6, "CSS": 4 }
+  "fallback_languages": {
+    "JavaScript": 62.8,
+    "Python": 30.4,
+    "TypeScript": 4.6,
+    "CSS": 1.8,
+    "HTML": 0.4
+  }
 }
