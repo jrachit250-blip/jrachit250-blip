@@ -16,9 +16,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/trace.svg?v=1796144072">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/trace.svg?v=1796144072">
-    <img alt="Engineering Trace diagram from Systems through Networks, Applications, Intelligence, to Impact across ML-Ready, IMovies, Multi-Modal Input Layer, and OnCampus." src="./assets/light/trace.svg?v=1796144072" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/trace.svg?v=1796144138">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/trace.svg?v=1796144138">
+    <img alt="Engineering Trace diagram from Systems through Networks, Applications, Intelligence, to Impact across ML-Ready, IMovies, Multi-Modal Input Layer, and OnCampus." src="./assets/light/trace.svg?v=1796144138" width="100%">
   </picture>
 </p>
 
@@ -53,13 +53,13 @@ Campus freelancing and portfolio platform connecting student builders with proje
 <!-- TRACE_DYNAMIC_START -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/telemetry.svg?v=1796144072">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/telemetry.svg?v=1796144072">
-    <img alt="Live GitHub telemetry: 4 repositories, 57 sampled commits, 18 active days, 4 followers." src="./assets/light/telemetry.svg?v=1796144072" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/telemetry.svg?v=1796144138">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/telemetry.svg?v=1796144138">
+    <img alt="Live GitHub telemetry: 4 repositories, 57 sampled commits, 19 active days, 4 followers." src="./assets/light/telemetry.svg?v=1796144138" width="100%">
   </picture>
 </p>
 
-<sub><code>LATEST SIGNAL</code> <code>Aagam124/Ml-ready-</code> (10d ago) &nbsp;·&nbsp; <code>LAST SYNC</code> <code>2026-12-01 16:54 UTC</code></sub>
+<sub><code>LATEST SIGNAL</code> <code>Aagam124/Ml-ready-</code> (10d ago) &nbsp;·&nbsp; <code>LAST SYNC</code> <code>2026-12-01 16:55 UTC</code></sub>
 <!-- TRACE_DYNAMIC_END -->
 
 ---
