@@ -38,6 +38,20 @@ I’m most interested in how systems communicate, scale, and stay reliable. My c
 
 ---
 
+## Networking & cloud engineering
+
+<p align="center">
+  <a href="./NETWORKING-CLOUD.md">
+    <img src="./assets/network-cloud-banner.svg" alt="Networking and cloud infrastructure architecture study" width="100%"/>
+  </a>
+</p>
+
+A focused track covering packet flow, routing and switching, Linux networking, and cloud network design.
+
+[Explore the networking & cloud lab portfolio →](./NETWORKING-CLOUD.md)
+
+---
+
 ## Selected work
 
 ### 01 · [Multi-Modal Input Layer](https://github.com/Aagam124/Multi-Modal-Input-Layer-for-Enterprise-AI-Systems)
