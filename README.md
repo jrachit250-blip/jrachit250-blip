@@ -1,66 +1,81 @@
-<!-- HERO -->
+<!-- PROFILE HEADER -->
 
-# AAGAM JAIN
-
-### Mapping the systems behind the internet.
-
-`NETWORKS × CLOUD × SYSTEMS × INTELLIGENCE`
-
-B.Tech CSE · Medi-Caps University · Indore, India
-
-`FIELD NOTES 001` &nbsp;·&nbsp; `MAP STATUS: IN PROGRESS`
-
----
-
-<!-- ENGINEERING TRACE -->
-
-## THE INTERNET ATLAS
-<sub><code>A MAP OF WHAT I'M LEARNING AND BUILDING</code></sub>
+<h1 align="center">AAGAM JAIN</h1>
+<p align="center">
+  <strong>Computer Science Student · Networking & Cloud Infrastructure</strong><br/>
+  Building a foundation in the systems, networks, and infrastructure that power modern software.
+</p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/internet-atlas.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/internet-atlas.svg">
-    <img alt="The Internet Atlas: a custom transit map connecting Systems, Networks, Cloud, Intelligence, and Products." src="./assets/trace.svg" width="100%">
-  </picture>
+  <a href="https://github.com/Aagam124">Main GitHub</a>
+  &nbsp;·&nbsp; Indore, India
 </p>
 
 ---
 
-<!-- DESTINATIONS -->
+<!-- ENGINEERING MAP -->
 
-## DESTINATIONS
-<sub><code>Selected work.</code></sub>
+## Engineering map
 
-**`01` &nbsp; [MULTI-MODAL INPUT LAYER](https://github.com/Aagam124/Multi-Modal-Input-Layer-for-Enterprise-AI-Systems)**  
-Standardizing multimodal input before downstream AI/telco engines.  
-<sub><code>Voice · Vision · Files · Text</code></sub>
+<p align="center">
+  <img src="./assets/internet-atlas.svg" alt="Engineering map showing systems, networking, cloud, intelligent systems, and software engineering." width="100%"/>
+</p>
 
-**`02` &nbsp; [ML-READY](https://github.com/Aagam124/Ml-ready-)** &nbsp;·&nbsp; [Live Demo](https://ml-ready.onrender.com)  
-Enterprise data quality and ML readiness platform detecting target leakage and dataset defects.  
-<sub><code>Python · FastAPI · React · TypeScript · MongoDB</code></sub>
+I’m most interested in how systems communicate, scale, and stay reliable. My current learning direction is computer networking and cloud infrastructure, supported by Linux, programming, and systems fundamentals.
 
-**`03` &nbsp; [IMOVIES](https://github.com/Aagam124/IMovies-Movie-Ticket-Booking)**  
-Movie ticket booking platform with movie discovery, seat selection, booking flow, and admin dashboard.  
-<sub><code>React · Node.js · Express · MongoDB</code></sub>
+---
 
-**`04` &nbsp; [ONCAMPUS](https://github.com/Aagam124/Oncampus)**  
-Student freelancing marketplace, project collaboration hub, and portfolio network.  
-<sub><code>React · Node.js · Express · MongoDB</code></sub>
+## Focus areas
+
+| Area | Current direction |
+|---|---|
+| **Computer networking** | TCP/IP, routing, switching, CCNA |
+| **Cloud infrastructure** | AWS concepts, VPCs, subnets, network architecture |
+| **Systems foundations** | Linux, Python, data structures and algorithms |
+| **Applied AI** | AI agents, multimodal input, practical experimentation |
+
+*Learning status matters: these are focus areas, not claims of production-level expertise.*
+
+---
+
+## Selected work
+
+### 01 · [Multi-Modal Input Layer](https://github.com/Aagam124/Multi-Modal-Input-Layer-for-Enterprise-AI-Systems)
+A proof of concept for normalizing voice, vision, files, and text before downstream AI and enterprise workflows.
+
+<sub>Python · Multimodal processing · AI systems</sub>
+
+### 02 · [ML-Ready](https://github.com/Aagam124/Ml-ready-)
+A data-quality and ML-readiness platform focused on identifying dataset issues such as target leakage.
+
+[Live demo](https://ml-ready.onrender.com)
+
+<sub>Python · FastAPI · React · TypeScript · MongoDB</sub>
+
+### 03 · [IMovies](https://github.com/Aagam124/IMovies-Movie-Ticket-Booking)
+A full-stack movie ticket booking application with discovery, seat selection, booking workflows, and an admin dashboard.
+
+<sub>React · Node.js · Express · MongoDB</sub>
+
+### 04 · [OnCampus](https://github.com/Aagam124/Oncampus)
+A student-focused marketplace and collaboration platform concept.
+
+<sub>React · Node.js · Express · MongoDB</sub>
 
 ---
 
 <!-- LIVE TELEMETRY -->
 
-## LIVE TELEMETRY
-<sub><code>AUTO-SYNCED FROM GITHUB</code></sub>
+## GitHub activity
+
+<sub>Automatically refreshed repository telemetry</sub>
 
 <!-- TRACE_DYNAMIC_START -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry.svg">
-    <img alt="Live telemetry: 3 repositories, 3 followers, 0 stars, 0 forks, 57 commits (12m), 21 active days." src="./assets/telemetry.svg" width="100%">
+    <img alt="GitHub activity telemetry" src="./assets/telemetry.svg" width="100%">
   </picture>
 </p>
 
@@ -70,35 +85,6 @@ Student freelancing marketplace, project collaboration hub, and portfolio networ
 
 ---
 
-<!-- CURRENT SIGNAL -->
-
-## CURRENT SIGNAL
-
-```text
-CURRENT SIGNAL
-│
-├── AI Agents
-├── Computer Networks
-├── DSA
-└── System Design
-```
-
----
-
-<!-- NEXT HOPS -->
-
-## NEXT HOPS
-
-`DSA` → `CCNA` → `SYSTEM DESIGN` → `DISTRIBUTED SYSTEMS` → `BIG BUILD`
-
----
-
-<!-- FOOTER -->
-
-**ATLAS STILL EXPANDING**
-
-Learn the protocol.  
-Trace the route.  
-Build what connects us.
-
-`Aagam Jain · Indore, India`
+<p align="center">
+  <sub>Learn the protocols. Understand the infrastructure. Build with intent.</sub>
+</p>
