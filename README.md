@@ -2,29 +2,26 @@
 
 # AAGAM JAIN
 
-### Follow the signal.
+### Mapping the systems behind the internet.
 
-`AI × NETWORKING × SYSTEMS × SOFTWARE`
+`NETWORKS × CLOUD × SYSTEMS × INTELLIGENCE`
 
 B.Tech CSE · Medi-Caps University · Indore, India
 
-```text
-●───●────●────●
-    TRACE ACTIVE
-```
+`FIELD NOTES 001` &nbsp;·&nbsp; `MAP STATUS: IN PROGRESS`
 
 ---
 
 <!-- ENGINEERING TRACE -->
 
-## ENGINEERING TRACE
-<sub><code>TRACE 001</code></sub>
+## THE INTERNET ATLAS
+<sub><code>A MAP OF WHAT I'M LEARNING AND BUILDING</code></sub>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/trace-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/trace.svg">
-    <img alt="Engineering Trace diagram connecting Systems, Networks, Applications, Intelligence, and Impact." src="./assets/trace.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/internet-atlas.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/internet-atlas.svg">
+    <img alt="The Internet Atlas: a custom transit map connecting Systems, Networks, Cloud, Intelligence, and Products." src="./assets/trace.svg" width="100%">
   </picture>
 </p>
 
@@ -98,10 +95,10 @@ CURRENT SIGNAL
 
 <!-- FOOTER -->
 
-**TRACE COMPLETE**
+**ATLAS STILL EXPANDING**
 
-Keep building.  
-Keep exploring.  
-**Follow the signal.**
+Learn the protocol.  
+Trace the route.  
+Build what connects us.
 
 `Aagam Jain · Indore, India`
