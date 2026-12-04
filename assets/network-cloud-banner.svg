@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
+<title id="t">Networking and Cloud Infrastructure</title><desc id="d">A professional architecture illustration connecting users through the internet, edge security, cloud VPC public and private subnets, application and data tiers.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101d2c"/><stop offset="1" stop-color="#0a111b"/></linearGradient><pattern id="p" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#30445a" opacity=".32"/></pattern></defs>
+<rect width="1200" height="430" rx="22" fill="url(#b)"/><rect width="1200" height="430" rx="22" fill="url(#p)"/>
+<text x="56" y="52" fill="#8ea6bd" font-family="monospace" font-size="12" letter-spacing="3">INFRASTRUCTURE STUDY / 001</text>
+<text x="56" y="105" fill="#f3f7fb" font-family="Arial,sans-serif" font-size="36" font-weight="700">NETWORKING &amp; CLOUD</text>
+<text x="58" y="135" fill="#9aafc3" font-family="Arial,sans-serif" font-size="16">From packet flow to cloud architecture.</text>
+<g stroke="#5fc7b7" stroke-width="3" fill="none" stroke-linecap="round">
+<path d="M170 254H290M410 254H500M700 254H790M930 254H1010"/>
+<path d="M600 292V340H850V292" stroke="#8baeff" opacity=".9"/>
+</g>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g><rect x="70" y="208" width="100" height="92" rx="12" fill="#14283a" stroke="#4b718b"/><text x="120" y="244" fill="#eaf2fa" font-size="15" font-weight="700">CLIENTS</text><text x="120" y="268" fill="#8fa8bf" font-size="12">Users</text></g>
+<g><rect x="290" y="208" width="120" height="92" rx="12" fill="#14283a" stroke="#4b718b"/><text x="350" y="244" fill="#eaf2fa" font-size="15" font-weight="700">INTERNET</text><text x="350" y="268" fill="#8fa8bf" font-size="12">Connectivity</text></g>
+<g><rect x="500" y="208" width="200" height="92" rx="12" fill="#182b40" stroke="#83a9ff" stroke-width="2"/><text x="600" y="241" fill="#eaf2fa" font-size="15" font-weight="700">VPC NETWORK</text><text x="600" y="265" fill="#a7bde0" font-size="12">Routes · Subnets · ACLs</text><text x="600" y="283" fill="#7f9ab6" font-size="10">CLOUD BOUNDARY</text></g>
+<g><rect x="790" y="208" width="140" height="92" rx="12" fill="#172d35" stroke="#5fc7b7"/><text x="860" y="244" fill="#eaf2fa" font-size="15" font-weight="700">APP TIER</text><text x="860" y="268" fill="#91bcb5" font-size="12">Public subnet</text></g>
+<g><rect x="1010" y="208" width="130" height="92" rx="12" fill="#29243b" stroke="#b69ae9"/><text x="1075" y="244" fill="#f1ecfb" font-size="15" font-weight="700">DATA TIER</text><text x="1075" y="268" fill="#b9a9d9" font-size="12">Private subnet</text></g>
+</g>
+<g font-family="monospace" font-size="11" fill="#8ea6bd"><text x="230" y="236" text-anchor="middle">HTTPS</text><text x="455" y="236" text-anchor="middle">EDGE / ROUTING</text><text x="745" y="236" text-anchor="middle">POLICY</text><text x="970" y="236" text-anchor="middle">PRIVATE LINK</text><text x="725" y="366" text-anchor="middle" fill="#9eb6d1">SEGMENTATION • SECURITY GROUPS • ROUTE TABLES</text></g>
+<path d="M56 390H1144" stroke="#2c4054"/><text x="56" y="412" fill="#6f879f" font-family="monospace" font-size="10" letter-spacing="1">CONCEPTUAL LEARNING DIAGRAM — NOT A DEPLOYED ARCHITECTURE</text><text x="1144" y="412" text-anchor="end" fill="#6f879f" font-family="monospace" font-size="10">AAGAM JAIN / INDORE</text>
+</svg>
