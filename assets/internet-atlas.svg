@@ -1,16 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
-<title id="title">The Internet Atlas — Aagam Jain</title><desc id="desc">A transit map connecting systems, networks, cloud, intelligence and products.</desc>
-<defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#26364a" opacity=".5"/></pattern><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect width="1200" height="560" rx="22" fill="#080e18"/><rect width="1200" height="560" rx="22" fill="url(#g)"/>
-<text x="54" y="54" fill="#8da6bf" font-family="monospace" font-size="13" letter-spacing="3">FIELD NOTES / 001 • A PERSONAL ENGINEERING MAP</text>
-<text x="54" y="111" fill="#f1f6fc" font-family="Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="1">THE INTERNET ATLAS</text><text x="56" y="143" fill="#8da6bf" font-family="monospace" font-size="15">Learning the routes behind connected systems.</text>
-<path d="M150 270H355V390H575V270H790V390H1045" fill="none" stroke="#39c6b4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M355 270V205H575V270" fill="none" stroke="#6b9cff" stroke-width="8" stroke-linecap="round"/><path d="M575 390V465H790V390" fill="none" stroke="#f0b45c" stroke-width="8" stroke-linecap="round"/><path d="M790 270V205H1045V270" fill="none" stroke="#bb8cff" stroke-width="8" stroke-linecap="round"/>
-<g font-family="monospace" font-size="13" fill="#dce8f5" text-anchor="middle">
-<g><circle cx="150" cy="270" r="13" fill="#080e18" stroke="#39c6b4" stroke-width="5"/><text x="150" y="310" font-weight="bold">SYSTEMS</text><text x="150" y="332" fill="#8da6bf">Linux · Python · DSA</text></g>
-<g><circle cx="355" cy="270" r="13" fill="#080e18" stroke="#6b9cff" stroke-width="5"/><text x="355" y="310" font-weight="bold">NETWORKS</text><text x="355" y="332" fill="#8da6bf">TCP/IP · Routing · CCNA</text></g>
-<g><circle cx="575" cy="270" r="13" fill="#080e18" stroke="#f0b45c" stroke-width="5"/><text x="575" y="310" font-weight="bold">CLOUD</text><text x="575" y="332" fill="#8da6bf">AWS · VPC · Infrastructure</text></g>
-<g><circle cx="790" cy="270" r="13" fill="#080e18" stroke="#bb8cff" stroke-width="5"/><text x="790" y="310" font-weight="bold">INTELLIGENCE</text><text x="790" y="332" fill="#8da6bf">AI · Agents · Multimodal</text></g>
-<g><circle cx="1045" cy="390" r="13" fill="#080e18" stroke="#39c6b4" stroke-width="5"/><text x="1045" y="430" font-weight="bold">PRODUCTS</text><text x="1045" y="452" fill="#8da6bf">Build · Test · Ship</text></g></g>
-<g font-family="monospace" font-size="12" fill="#91a9c0"><text x="465" y="190" text-anchor="middle">PACKET ROUTE</text><text x="682" y="488" text-anchor="middle">INFRASTRUCTURE LAYER</text><text x="917" y="190" text-anchor="middle">AUTOMATION LINE</text></g>
-<g transform="translate(54 510)" font-family="monospace"><text fill="#39c6b4" font-size="12" letter-spacing="2">MAP STATUS</text><text x="118" fill="#8da6bf" font-size="12">IN PROGRESS</text><circle cx="1090" cy="-4" r="5" fill="#39c6b4" filter="url(#glow)"/><text x="1105" y="0" fill="#8da6bf" font-size="11">LIVE</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">Aagam Jain — Engineering Systems Map</title>
+<desc id="desc">A refined engineering map showing foundations in systems, computer networking, cloud infrastructure, intelligent systems, and software products.</desc>
+<defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#26364a" stroke-width="1" opacity=".32"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1724"/><stop offset="1" stop-color="#080e17"/></linearGradient>
+  <linearGradient id="route" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#57c7b5"/><stop offset=".52" stop-color="#83a9ff"/><stop offset="1" stop-color="#c19aff"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="1200" height="620" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="620" rx="24" fill="url(#grid)"/>
+<path d="M48 36H1152" stroke="#314256" opacity=".7"/>
+<text x="64" y="72" fill="#7f9ab6" font-family="monospace" font-size="12" letter-spacing="3">AAGAM JAIN  /  ENGINEERING FIELD GUIDE  /  2026</text>
+<text x="64" y="139" fill="#f2f6fb" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-1">BUILDING WHAT CONNECTS.</text>
+<text x="66" y="174" fill="#9db0c5" font-family="Arial,sans-serif" font-size="18">Computer science • Computer networks • Cloud infrastructure</text>
+<text x="1136" y="78" text-anchor="end" fill="#6f879f" font-family="monospace" font-size="11" letter-spacing="2">PERSONAL KNOWLEDGE MAP</text>
+<text x="1136" y="101" text-anchor="end" fill="#55c8b5" font-family="monospace" font-size="12">REV. 01  /  IN PROGRESS</text>
+<path d="M112 285H1088" stroke="#24384b" stroke-width="10" stroke-linecap="round"/>
+<path d="M112 285H1088" stroke="url(#route)" stroke-width="3" stroke-linecap="round"/>
+<g stroke="#0b1420" stroke-width="5">
+ <circle cx="132" cy="285" r="12" fill="#57c7b5"/><circle cx="366" cy="285" r="12" fill="#73b9c7"/><circle cx="600" cy="285" r="12" fill="#83a9ff"/><circle cx="834" cy="285" r="12" fill="#a994f2"/><circle cx="1068" cy="285" r="12" fill="#c19aff"/>
+</g>
+<g font-family="monospace" font-size="11" letter-spacing="2" fill="#7891aa">
+ <text x="132" y="244" text-anchor="middle">01 / FOUNDATION</text><text x="366" y="244" text-anchor="middle">02 / CORE FOCUS</text><text x="600" y="244" text-anchor="middle">03 / NEXT LAYER</text><text x="834" y="244" text-anchor="middle">04 / EXPLORATION</text><text x="1068" y="244" text-anchor="middle">05 / DELIVERY</text>
+</g>
+<g font-family="Arial,sans-serif">
+ <g><text x="132" y="338" text-anchor="middle" fill="#edf3fa" font-size="19" font-weight="700">SYSTEMS</text><text x="132" y="367" text-anchor="middle" fill="#91a7bd" font-size="13">Linux · Python · DSA</text><text x="132" y="392" text-anchor="middle" fill="#647f99" font-size="12">Strong fundamentals</text></g>
+ <g><text x="366" y="338" text-anchor="middle" fill="#edf3fa" font-size="19" font-weight="700">NETWORKING</text><text x="366" y="367" text-anchor="middle" fill="#91a7bd" font-size="13">TCP/IP · Routing · Switching</text><text x="366" y="392" text-anchor="middle" fill="#647f99" font-size="12">CCNA learning path</text></g>
+ <g><text x="600" y="338" text-anchor="middle" fill="#edf3fa" font-size="19" font-weight="700">CLOUD</text><text x="600" y="367" text-anchor="middle" fill="#91a7bd" font-size="13">AWS · VPC · Subnets</text><text x="600" y="392" text-anchor="middle" fill="#647f99" font-size="12">Infrastructure concepts</text></g>
+ <g><text x="834" y="338" text-anchor="middle" fill="#edf3fa" font-size="19" font-weight="700">INTELLIGENT SYSTEMS</text><text x="834" y="367" text-anchor="middle" fill="#91a7bd" font-size="13">AI agents · Multimodal</text><text x="834" y="392" text-anchor="middle" fill="#647f99" font-size="12">Applied experimentation</text></g>
+ <g><text x="1068" y="338" text-anchor="middle" fill="#edf3fa" font-size="19" font-weight="700">ENGINEERING</text><text x="1068" y="367" text-anchor="middle" fill="#91a7bd" font-size="13">Build · Test · Ship</text><text x="1068" y="392" text-anchor="middle" fill="#647f99" font-size="12">Projects with purpose</text></g>
+</g>
+<path d="M64 448H1136" stroke="#26394d"/>
+<text x="64" y="490" fill="#55c8b5" font-family="monospace" font-size="11" letter-spacing="2">WORKING PRINCIPLE</text>
+<text x="64" y="526" fill="#dce6f1" font-family="Arial,sans-serif" font-size="21">Understand the layers. Trace the dependencies. Engineer the whole system.</text>
+<text x="64" y="578" fill="#7189a1" font-family="monospace" font-size="11" letter-spacing="1">INDORE, INDIA</text>
+<text x="1136" y="578" text-anchor="end" fill="#7189a1" font-family="monospace" font-size="11" letter-spacing="1">NETWORKS × CLOUD × SYSTEMS</text>
+</svg>
