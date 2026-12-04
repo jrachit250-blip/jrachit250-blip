@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">The Internet Atlas — Aagam Jain</title><desc id="desc">A transit map connecting systems, networks, cloud, intelligence and products.</desc>
+<defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#26364a" opacity=".5"/></pattern><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="560" rx="22" fill="#080e18"/><rect width="1200" height="560" rx="22" fill="url(#g)"/>
+<text x="54" y="54" fill="#8da6bf" font-family="monospace" font-size="13" letter-spacing="3">FIELD NOTES / 001 • A PERSONAL ENGINEERING MAP</text>
+<text x="54" y="111" fill="#f1f6fc" font-family="Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="1">THE INTERNET ATLAS</text><text x="56" y="143" fill="#8da6bf" font-family="monospace" font-size="15">Learning the routes behind connected systems.</text>
+<path d="M150 270H355V390H575V270H790V390H1045" fill="none" stroke="#39c6b4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355 270V205H575V270" fill="none" stroke="#6b9cff" stroke-width="8" stroke-linecap="round"/><path d="M575 390V465H790V390" fill="none" stroke="#f0b45c" stroke-width="8" stroke-linecap="round"/><path d="M790 270V205H1045V270" fill="none" stroke="#bb8cff" stroke-width="8" stroke-linecap="round"/>
+<g font-family="monospace" font-size="13" fill="#dce8f5" text-anchor="middle">
+<g><circle cx="150" cy="270" r="13" fill="#080e18" stroke="#39c6b4" stroke-width="5"/><text x="150" y="310" font-weight="bold">SYSTEMS</text><text x="150" y="332" fill="#8da6bf">Linux · Python · DSA</text></g>
+<g><circle cx="355" cy="270" r="13" fill="#080e18" stroke="#6b9cff" stroke-width="5"/><text x="355" y="310" font-weight="bold">NETWORKS</text><text x="355" y="332" fill="#8da6bf">TCP/IP · Routing · CCNA</text></g>
+<g><circle cx="575" cy="270" r="13" fill="#080e18" stroke="#f0b45c" stroke-width="5"/><text x="575" y="310" font-weight="bold">CLOUD</text><text x="575" y="332" fill="#8da6bf">AWS · VPC · Infrastructure</text></g>
+<g><circle cx="790" cy="270" r="13" fill="#080e18" stroke="#bb8cff" stroke-width="5"/><text x="790" y="310" font-weight="bold">INTELLIGENCE</text><text x="790" y="332" fill="#8da6bf">AI · Agents · Multimodal</text></g>
+<g><circle cx="1045" cy="390" r="13" fill="#080e18" stroke="#39c6b4" stroke-width="5"/><text x="1045" y="430" font-weight="bold">PRODUCTS</text><text x="1045" y="452" fill="#8da6bf">Build · Test · Ship</text></g></g>
+<g font-family="monospace" font-size="12" fill="#91a9c0"><text x="465" y="190" text-anchor="middle">PACKET ROUTE</text><text x="682" y="488" text-anchor="middle">INFRASTRUCTURE LAYER</text><text x="917" y="190" text-anchor="middle">AUTOMATION LINE</text></g>
+<g transform="translate(54 510)" font-family="monospace"><text fill="#39c6b4" font-size="12" letter-spacing="2">MAP STATUS</text><text x="118" fill="#8da6bf" font-size="12">IN PROGRESS</text><circle cx="1090" cy="-4" r="5" fill="#39c6b4" filter="url(#glow)"/><text x="1105" y="0" fill="#8da6bf" font-size="11">LIVE</text></g></svg>
