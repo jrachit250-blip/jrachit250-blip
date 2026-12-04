@@ -49,6 +49,8 @@ I’m most interested in how systems communicate, scale, and stay reliable. My c
 A focused track covering packet flow, routing and switching, Linux networking, and cloud network design.
 
 [Explore the networking & cloud lab portfolio →](./NETWORKING-CLOUD.md)
+**First lab:** [Two-router static routing](./labs/01-two-router-static-routing.md) — topology, IP plan, Cisco IOS configuration, verification, and troubleshooting.
+
 
 ---
 
