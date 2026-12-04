@@ -22,11 +22,11 @@ This page is a learning portfolio. Topics below describe the areas I am studying
 
 ## Lab portfolio
 
-The next step is to publish each lab with a topology, addressing table, configuration, verification commands, screenshots, and a short explanation of what failed and how it was fixed.
+Each lab is documented with a topology, addressing table, configuration, verification commands, and troubleshooting guidance. Execution evidence is added only after the lab has actually been run.
 
 ### Planned lab sequence
 
-1. **Two-router connectivity** — separate IPv4 networks connected through a point-to-point link.
+1. **[Two-router static routing](./labs/01-two-router-static-routing.md)** — separate IPv4 networks connected through a point-to-point link. A reproducible configuration guide is published; execution evidence is still to be added.
 2. **VLAN segmentation** — access ports, trunk links, and inter-VLAN communication.
 3. **Subnetting practice** — plan address ranges and validate host/network boundaries.
 4. **Linux network diagnostics** — inspect interfaces, routes, DNS, sockets, and connectivity.
